@@ -9,7 +9,7 @@ export async function sendVerificationEmail(
 ): Promise<ApiResponse> {
     try {
         await resend.emails.send({
-            from: "testimania@ezzcrafts.com",
+            from: "testimania@hackverz.in",
             to: email,
             subject: "Verification code from Testimania",
             react: VerificationEmail({ username, otp: verifyCode }),
